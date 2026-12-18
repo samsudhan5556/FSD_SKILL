@@ -1,25 +1,70 @@
-Student Course Management and Learning Progress Tracking System
-A web-based system to manage students, courses, and learning progress in one place.
-Problem Statement
-Many institutions still manage student records, course enrollments, and grades using spreadsheets or paper files. This leads to scattered data, manual grade calculations, and no easy way for students or teachers to see learning progress. This project provides a single system where administrators manage courses and students, instructors record performance, and students track their own progress.
-Features
-• Student registration and login
-• Add, update, delete, and view students and courses
-• Course enrollment for students
-• Record marks and attendance
-• View grades and course completion percentage
-• Progress dashboard with charts
-• Role-based access (Admin, Instructor, Student)
-• Search and filter courses and students
-Tech Stack
-• Frontend: React.js, HTML, CSS
-• Backend: Node.js, Express.js
-• Database: MongoDB
-• Authentication: JWT
-• Version Control: Git and GitHub
-Project Status
-Week 1: Repository created and project documentation prepared.
-Author
-Your Name:Samuvel U
-Roll No:2546015
-Course:BCA
+# Student Course Management and Learning Progress Tracking System
+
+A web-based platform to manage student enrollments, courses, assessments, and learning progress in one place.
+
+## 1. Problem Statement
+
+Educational institutions often manage student records, course enrollments, assignments, and grades using spreadsheets or paper files. This causes:
+
+- Scattered and duplicated data that is hard to keep consistent
+- No real-time view of a student's learning progress
+- Manual, time-consuming grade and attendance calculations
+- Poor visibility for instructors on struggling students
+- Limited ways for students to track their own performance
+
+**Goal:** Build a centralized system where administrators manage courses and students, instructors track performance, and students monitor their own learning progress.
+
+## 2. Features
+
+### Admin
+- Manage students, instructors, and courses (add, edit, delete, view)
+- Assign instructors to courses
+- View system-wide reports
+
+### Instructor
+- Create and update course content and modules
+- Record marks, assignments, and attendance
+- View class performance and identify low performers
+
+### Student
+- Register, log in, and manage profile
+- Browse and enroll in courses
+- View grades, attendance, and completion percentage
+- Track progress through dashboards and charts
+
+### Common
+- Role-based authentication and authorization
+- Search and filter courses and students
+- Progress analytics (course completion %, average scores, trends)
+- Responsive user interface
+
+## 3. Tech Stack
+
+| Layer          | Technology                     |
+|----------------|--------------------------------|
+| Frontend       | React.js, HTML5, CSS3, Bootstrap/Tailwind |
+| Backend        | Node.js, Express.js            |
+| Database       | MongoDB (Mongoose)             |
+| Authentication | JWT, bcrypt                    |
+| Charts         | Chart.js / Recharts            |
+| Version Control| Git, GitHub                    |
+| Tools          | VS Code, Postman               |
+
+## 4. Project Roadmap
+
+| Week | Milestone |
+|------|-----------|
+| 1 | Repository setup, problem statement, features, tech stack |
+| 2+ | To be updated as the course progresses |
+
+## 5. Getting Started
+
+```bash
+git clone https://github.com/<your-username>/student-course-management-system.git
+cd student-course-management-system
+```
+Setup instructions for frontend and backend will be added in later weeks.
+
+## 6. Author
+
+Samuvel U||BCA II
