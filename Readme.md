@@ -57,14 +57,6 @@ Educational institutions often manage student records, course enrollments, assig
 | 1 | Repository setup, problem statement, features, tech stack |
 | 2+ | To be updated as the course progresses |
 
-## 5. Getting Started
-
-```bash
-git clone https://github.com/<your-username>/student-course-management-system.git
-cd student-course-management-system
-```
-Setup instructions for frontend and backend will be added in later weeks.
-
-## 6. Author
+## 5. Author
 
 Samuvel U||BCA II
